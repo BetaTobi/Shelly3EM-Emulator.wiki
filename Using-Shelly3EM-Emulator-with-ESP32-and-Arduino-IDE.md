@@ -21,7 +21,8 @@ Next, you need to select your board (your ESP32 model, e.g. ESP32 Dev Kit) from 
 
 Typically, there is given a pre-selection already, which should be the correct one.
 
-![image](https://github.com/user-attachments/assets/fb0cd24f-9fdd-4a85-87a6-885748d2ae95)
+
+![image](https://github.com/user-attachments/assets/24b9f20a-52dc-41b1-9907-d956b8e9e320)
 
 ![image](https://github.com/user-attachments/assets/28ec4725-7fe1-48dd-95c7-db29a055bcb5)
 
@@ -32,14 +33,13 @@ I recommend “esp32 by Espressif Systems”, but others might work, too.
 
 Just search for “esp32” within the Boards Manager and click install.
 
-
-![image](https://github.com/user-attachments/assets/b128589c-cf6b-470f-9713-d260e3b58327)
+![image](https://github.com/user-attachments/assets/3b4b8ab2-ecda-4a51-8e2a-d4113f4fb208)
 
 If “esp32 by Espressif Systems” does not appear in your list, you might need to define an additional “source” for this.
 
 To do so, open “preferences” and “settings” and add the following URL at “Additional boards manager URLs:”: https://dl.espressif.com/dl/package_esp32_index.json
 
-![image](https://github.com/user-attachments/assets/ef3f8fcc-e690-4a56-a244-68d4d4a39a46)
+![image](https://github.com/user-attachments/assets/015a5f2c-1abd-44f6-bb35-c80d129a321a)
 
 ![image](https://github.com/user-attachments/assets/eb702861-799d-4956-8dcd-8fc9d878cc07)
 
@@ -52,7 +52,7 @@ These are:
 + ArduinoJson.h
 + PubSubClient.h
 
-![image](https://github.com/user-attachments/assets/af4742c6-4252-47e3-90a5-121bd775dc17)
+![image](https://github.com/user-attachments/assets/fc5b35b5-92d3-4aeb-bfff-49cbf3dd5df3)
 
 Now you have to change and adapt the settings, according to your needs and values, directly at the beginning of the code.
 
@@ -86,7 +86,7 @@ Next, you have to define the MQTT topics, according to your values.
 After all changes have been done, you can try (verify) the code.
 If everything is fine, you can upload the code to your connected ESP32.
 
-![image](https://github.com/user-attachments/assets/b999cb96-270e-41fb-8754-65e4b166da40)
+![image](https://github.com/user-attachments/assets/76c5c455-87d4-47ca-841d-5251205f96c8)
 
 That’s all.
 You should be able to install and use your Stromwächter, using the IP of the ESP32.
