@@ -89,6 +89,5 @@ If everything is fine, you can upload the code to your connected ESP32.
 ![image](https://github.com/user-attachments/assets/76c5c455-87d4-47ca-841d-5251205f96c8)
 
 That’s all.
-You should be able to install and use your Stromwächter, using the IP of the ESP32.
 
 Have fun :-)
